@@ -27,7 +27,7 @@
 		"cyrus-claude-runner": "workspace:*",
 		"cyrus-core": "workspace:*",
 		"cyrus-ndjson-client": "workspace:*",
-		"file-type": "^18.7.0"
+		"file-type": "^21.3.1"
 	},
 	"devDependencies": {
 		"@types/node": "^20.0.0",
